@@ -1,0 +1,57 @@
+[
+  {
+    "category": "Voice of Customer (VoC)",
+    "name": "Journeys",
+    "description": "Customer journey management to map and orchestrate journeys across web, app, Zalo, social, email, and contact center. Visualize paths, drop-offs, and handoffs; monitor CSAT/NPS/CES per touchpoint; detect friction and anomalies in real time; and automatically trigger actions (send a message, open a ticket, notify a team, update a segment) to improve experience."
+  },
+  {
+    "category": "Voice of Customer (VoC)",
+    "name": "Surveys",
+    "description": "Automated multi-channel surveys via web, mobile, Zalo, SMS, email, QR, and POS. Ready-to-use CSAT/CES/NPS templates, branching logic, quotas, throttling, and multilingual delivery. GenAI extracts topics, sentiment, and intent; low-score responses can auto-create tickets or trigger outreach. Real-time dashboards and export/API to sync with CRM and BI."
+  },
+  {
+    "category": "Voice of Customer (VoC)",
+    "name": "Reviews",
+    "description": "One-stop review management to aggregate, analyze, and respond across major platforms. Track ratings and sentiment trends over time, surface urgent issues, and protect brand reputation with alerts, suggested replies, and automated workflows that escalate critical feedback into tickets and notify owners."
+  },
+  {
+    "category": "Voice of Customer (VoC)",
+    "name": "Conversations",
+    "description": "Centralize conversations from chat, call, email, and social (including Zalo). GenAI summarizes threads in seconds, extracts topics, intent, and emotion, and highlights next best actions. Provide agents with context from Customer 360, recommended answers from knowledge, and real-time translation for multilingual support."
+  },
+  {
+    "category": "AI Customer Service",
+    "name": "AI Inbox",
+    "description": "Cross-channel Inbox with AI Agent that provides 24/7, human-like support. Automates FAQs and transactions, retrieves answers from knowledge (RAG), follows business rules and guardrails, and hands off to humans with full context when needed. Supports smart routing, macros, and quality dashboards for CSAT, first-response time, and deflection."
+  },
+  {
+    "category": "AI Customer Service",
+    "name": "Tickets",
+    "description": "One-stop ticket management with queues, assignment, escalation, and SLA policies (first response, next response, resolution). Auto-tagging with GenAI, knowledge suggestions, parent–child tickets, and custom fields. Every ticket links to conversations and Customer 360, enabling faster, more consistent resolutions."
+  },
+  {
+    "category": "Insights",
+    "name": "Experience",
+    "description": "Customer insights powered by GenAI across text, chat, and calls: topic clustering, sentiment/emotion detection, intent classification, and root-cause analysis. Includes call and chat analysis with transcription, speaker separation, and highlights. Connects findings to journeys and segments to prioritize actions with measurable impact."
+  },
+  {
+    "category": "Insights",
+    "name": "Operation",
+    "description": "Operational analytics for CX teams: survey response and completion rates, campaign reach, agent productivity, ticket backlogs and SLA risk, AI accuracy and response speed, and CSAT/NPS/CES. Role-based dashboards, cohort and segment filters, and exports/APIs for data pipelines."
+  },
+  {
+    "category": "Customer 360",
+    "name": "Customers",
+    "description": "Unified Customer 360 (xProfile) with identity resolution across web, app, Zalo, social, voice, and CRM. Consolidated timeline of events, preferences, and purchases; computed scores (CSAT, NPS, CES), lifetime value, and churn propensity. Power segmentation, personalization, and proactive service."
+  },
+  {
+    "category": "Customer 360",
+    "name": "Engagement",
+    "description": "Campaign orchestration across email, SMS, and Zalo (including Zalo Mini App). Build segments from behaviors and attributes, trigger journeys from events (purchase, low CSAT, abandoned cart), and coordinate outreach with rate-limiting and quiet hours. Measure opens/clicks/replies, conversions, and retention lift."
+  },
+  {
+    "category": "AI & Automation",
+    "name": "Settings & Automation",
+		"description": "No-code automation and AI configuration: set up AI Agents and knowledge bases; define event triggers (survey submitted, negative review, SLA breach), conditions, and actions (send message, create ticket, update profile/segment, call webhook). Governance with roles, audit logs, and versioning to keep automations safe and compliant."
+	}
+]
